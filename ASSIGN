@@ -1,0 +1,24 @@
+1. How Java is different from other programming languages?
+Java is high level language.its operting oriented programing language.java programs can run on any operating system with a jvm.
+Java allows concurrent execution of mulltiple task for efficiency.Java struture design allows easy maintenance and growth of application. 
+
+2. Explain about public static void main(String[] args)
+public key word access modifier.it must be public so the jvm can see and excute it .
+Static is a fixed state .This allows the jvm to call the method without creating an object of the class.
+Void is a return type.The methhod doesn't any value .Once main finish, the program simply ends.
+main is method name.This is specific identifier the jvm is hard coded to look for .if you name is  start or begin the program  won't run .
+String[] args the parameters.This  is array of Strings.It data into the program from the command line whn you launch it..
+
+3. Write a sample program to print following:
+package javaassign;
+
+public class simple {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+System.out.println("HELLO WORLD");
+	}
+
+}
+OUTPUT;
+HELLO WORLD
